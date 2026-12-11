@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fawn Of Faith (@butdaddyilovehim11)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif;background:#001935;color:#f4f7fb;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:#00b8ff;text-decoration:none}
+a:hover{text-decoration:underline}
+/* Top Tumblr nav */
+.topnav{position:sticky;top:0;z-index:50;background:#102b48;border-bottom:1px solid #29435f;height:54px;display:flex;align-items:center;gap:16px;padding:0 16px}
+.topnav .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px;letter-spacing:-0.5px;color:#f4f7fb;flex-shrink:0}
+.topnav .logo .tbox{background:#f4f7fb;color:#102b48;width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;line-height:1}
+.topnav .search{flex:1;max-width:480px;margin:0 auto;background:#001935;border-radius:6px;height:36px;display:flex;align-items:center;padding:0 12px;color:#a8b9cc;font-size:14px;gap:8px}
+.topnav .icons{display:flex;align-items:center;gap:18px;color:#f4f7fb;flex-shrink:0}
+.topnav .icons svg{width:22px;height:22px;display:block}
+.topnav .nav-avatar{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.topnav .newpost{background:#00b8ff;color:#102b48;font-weight:700;font-size:14px;border-radius:6px;padding:7px 14px;white-space:nowrap}
+/* Layout */
+.wrap{max-width:540px;margin:0 auto;padding:20px 12px 40px}
+@media (max-width:600px){.wrap{padding:12px 8px 32px}.topnav .search{display:none}}
+/* Blog header card */
+.blogcard{background:#102b48;border:1px solid #29435f;border-radius:6px;padding:20px;margin-bottom:20px}
+.blogcard .row{display:flex;gap:16px;align-items:flex-start}
+.blogcard img.blog-avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.blogcard h1{font-size:28px;line-height:1.2;font-weight:800;letter-spacing:-0.3px}
+.blogcard .handle{color:#a8b9cc;font-size:14px;margin-top:2px}
+.blogcard .desc{margin-top:8px;font-size:15px}
+.blogcard .stats{margin-top:10px;color:#a8b9cc;font-size:13px}
+.blogcard .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.btn-follow{background:#00b8ff;color:#102b48;font-weight:700;border:none;border-radius:6px;padding:8px 18px;font-size:14px;cursor:pointer}
+.btn-ghost{background:#102b48;color:#f4f7fb;border:1px solid #29435f;border-radius:6px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn-ghost:hover{text-decoration:none;background:#001935}
+.archivenote{margin-top:12px;font-size:12px;color:#a8b9cc;line-height:1.5}
+/* Archive index card */
+.archivecard{background:#102b48;border:1px solid #29435f;border-radius:6px;padding:16px 20px;margin-bottom:20px}
+.archivecard h2{font-size:16px;font-weight:800;margin-bottom:4px}
+.archivecard .sub{font-size:13px;color:#a8b9cc;margin-bottom:10px}
+.archivecard .list{max-height:320px;overflow:auto;border-top:1px solid #29435f}
+.archivecard .item{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #29435f;font-size:13px;align-items:baseline}
+.archivecard .item .d{color:#a8b9cc;white-space:nowrap;font-size:12px;min-width:92px}
+.archivecard .item a{color:#f4f7fb;font-weight:600}
+.archivecard .item a:hover{color:#00b8ff}
+/* Post card */
+.post{background:#102b48;border:1px solid #29435f;border-radius:6px;margin-bottom:20px;overflow:hidden}
+.post-head{display:flex;align-items:center;gap:10px;padding:12px 20px 0}
+.post-head img.av{width:32px;height:32px;border-radius:50%;object-fit:cover;flex-shrink:0;background:#29435f}
+.post-head .who{font-size:14px;line-height:1.35;min-width:0}
+.post-head .who b{font-weight:700}
+.post-head .who .muted{color:#a8b9cc}
+.post-head .when{margin-left:auto;color:#a8b9cc;font-size:13px;white-space:nowrap;flex-shrink:0}
+.post-head .chain{font-size:12px;color:#a8b9cc;margin-top:2px}
+.post-body{padding:12px 20px 4px;overflow-wrap:break-word;word-break:break-word}
+.post-body p{margin:0 0 12px}
+.post-body p:last-child{margin-bottom:0}
+.post-body blockquote{border-left:3px solid #29435f;padding-left:12px;margin:0 0 12px;color:#f4f7fb}
+.post-body img{max-width:100%;height:auto;display:block;margin:8px auto;border-radius:2px}
+.post-body a{color:#00b8ff}
+.qbox{background:#001935;border-radius:6px;padding:12px 14px;margin-bottom:12px}
+.qbox .q{font-weight:600}
+.tags{padding:8px 20px 14px;font-size:14px;color:#a8b9cc;line-height:1.6}
+.tags a{color:#a8b9cc}
+.tags a:hover{color:#f4f7fb;text-decoration:none}
+.post-foot{border-top:1px solid #29435f;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.post-foot .notes{color:#a8b9cc;font-size:13px}
+.post-foot .actions{display:flex;gap:18px;align-items:center;color:#a8b9cc}
+.post-foot .actions svg{width:20px;height:20px;display:block}
+.post-foot .actions span{display:inline-flex;cursor:default}
+.permalink{font-size:12px;color:#91a6bf;padding:0 20px 12px}
+.permalink a{color:#91a6bf}
+/* Footer */
+.pagefoot{text-align:center;color:#a8b9cc;font-size:12px;padding:10px 16px 30px;line-height:1.6}
+.pagefoot a{color:#a8b9cc}
+
+/* Dark blue app palette */
+:root{color-scheme:dark}
+.topnav{background:#001935}
+.topnav .logo .tbox{background:#f4f7fb;color:#001935}
+.topnav .search{background:#203c57}
+.topnav .newpost,.btn-follow{color:#001935}
+</style></head><body>
+<div class="topnav">
+<div class="logo"><span class="tbox">t</span><span>tumblr</span></div>
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg><span>Search Tumblr</span></div>
+<div class="icons">
+<span title="Home"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></span><span title="Explore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2z" fill="currentColor" stroke="none"/></svg></span><span title="Activity"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 9a6 6 0 1 0-12 0c0 6-2 7-2 7h16s-2-1-2-7z" stroke-linejoin="round"/><path d="M10 20a2 2 0 0 0 4 0" stroke-linecap="round"/></svg></span><span title="Messages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z" stroke-linejoin="round"/></svg></span>
+<img class="nav-avatar" src="media/blog-avatar-512.png" alt="">
+<span class="newpost">New Post</span>
+</div></div>
+<div class="wrap">

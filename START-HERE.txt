@@ -1,0 +1,23 @@
+TUMBLR AUTO-UPDATER — EVERYTHING YOU NEED
+
+This folder contains all project files for both accounts:
+  @butdaddyilovehim11
+  @napoleonkicksass
+
+1. Create a public GitHub repository.
+2. Upload the CONTENTS of this folder to the repository root.
+   Include .github/workflows/update.yml — the .github folder may be hidden.
+   Do not upload this enclosing folder or the ZIP itself.
+3. Settings > Pages > Source: GitHub Actions.
+4. Actions > Refresh Tumblr archives > Run workflow.
+
+Open README.md for full instructions, including how to add the hidden workflow.
+Python dependencies in requirements.txt are installed automatically by GitHub.
+No need to install Python on your computer for the hosted setup.
+No Tumblr password or API key is required.
+
+Nothing is live until you complete setup. Hosting requires your GitHub account.
+The website will be PUBLIC. Checks run approximately hourly, not instantly.
+Downloaded HTML copies do not update themselves; use the live website.
+The updater generates fresh archives for both blogs; existing archives are not
+required for setup. This is a current snapshot, not a history of deleted posts.
